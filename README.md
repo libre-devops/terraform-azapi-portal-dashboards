@@ -157,10 +157,13 @@ group works.
 
 ## Moving from azurerm_portal_dashboard
 
-Keep the existing dashboard and hand it to this module without recreating it:
+Keep the existing dashboard and hand it to this module without recreating it. This was tested end
+to end on 16 Dec 2026 (azurerm 5.16, azapi 2.14), on a dashboard with a GUID name and keyed Markdown,
+video and metrics tiles: it came out identical, and later plans were clean.
 
 1. Pass the old `dashboard_properties` JSON as the dashboard's `json`; the keyed form is accepted.
-   Set `name` to the existing resource name and `display_name` to its title.
+   Set `name` to the existing resource name, `display_name` to its title (azurerm keeps it in the
+   `hidden-title` tag), and the module's `tags` to the rest of its tags.
 2. Stop managing the old resource, and import the dashboard into the module:
 
 ```hcl
@@ -178,10 +181,16 @@ import {
 }
 ```
 
-Azure returns the same dashboard keyed at 2019-01-01-preview, the version
-`azurerm_portal_dashboard` uses, and as arrays at the versions this module uses, so the module
-reads the imported dashboard in the form it writes. This route has not been run end to end; check
-that the first plan shows no tile changes before applying it.
+3. Run that one plan and apply with azapi's no-op suppression off, by setting
+   `ARM_IGNORE_NO_OP_CHANGES=false` in the environment (or `ignore_no_op_changes = false` in the
+   azapi provider block). Expect the plan to show the dashboard's Markdown text being written back.
+4. Remove the `removed` and `import` blocks, and the setting. The next plan shows no changes.
+
+Step 3 matters. azapi builds an imported dashboard's state through its embedded schema, which drops
+the text of Markdown tiles in the form the api-version does not describe. With no-op suppression on,
+azapi sees the JSON matching the live dashboard and sends that stripped copy instead with the import's
+first update, so the tiles lose their text (a second apply puts it back). With it off, the JSON is
+sent as written.
 
 ## Cost
 
