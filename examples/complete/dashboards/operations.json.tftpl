@@ -1,0 +1,51 @@
+{
+  "properties": {
+    "lenses": [
+      {
+        "order": 0,
+        "parts": [
+          {
+            "position": { "x": 0, "y": 0, "colSpan": 12, "rowSpan": 2 },
+            "metadata": {
+              "inputs": [],
+              "type": "Extension/HubsExtension/PartType/MarkdownPart",
+              "settings": {
+                "content": {
+                  "settings": {
+                    "content": "## Operations (${environment})\nStart here for the ${environment} estate.",
+                    "title": "Operations",
+                    "subtitle": "${environment}",
+                    "markdownUri": null
+                  }
+                }
+              }
+            }
+          },
+          {
+            "position": { "x": 0, "y": 2, "colSpan": 6, "rowSpan": 3 },
+            "metadata": {
+              "inputs": [],
+              "type": "Extension/HubsExtension/PartType/MarkdownPart",
+              "settings": {
+                "content": {
+                  "settings": {
+                    "content": "- [Resource group](https://portal.azure.com/#resource${resource_group_id}/overview)\n- [Activity log](https://portal.azure.com/#resource${resource_group_id}/eventlogs)",
+                    "title": "Links",
+                    "subtitle": "",
+                    "markdownUri": null
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": { "model": {} }
+  },
+  "name": "Operations",
+  "type": "Microsoft.Portal/dashboards",
+  "location": "INSERT LOCATION",
+  "tags": { "hidden-title": "Operations" },
+  "apiVersion": "2022-12-01-preview"
+}

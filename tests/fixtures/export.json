@@ -1,0 +1,56 @@
+{
+  "properties": {
+    "lenses": [
+      {
+        "order": 0,
+        "parts": [
+          {
+            "position": { "x": 0, "y": 0, "colSpan": 6, "rowSpan": 2 },
+            "metadata": {
+              "inputs": [],
+              "type": "Extension/HubsExtension/PartType/MarkdownPart",
+              "settings": {
+                "content": {
+                  "settings": {
+                    "content": "## Operations\nRunbooks and contacts.",
+                    "title": "Operations",
+                    "subtitle": "",
+                    "markdownUri": null
+                  }
+                }
+              }
+            }
+          },
+          {
+            "position": { "x": 6, "y": 0, "colSpan": 6, "rowSpan": 4 },
+            "metadata": {
+              "inputs": [
+                {
+                  "name": "queryInputs",
+                  "value": {
+                    "timespan": { "duration": "PT1H" },
+                    "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-ldo-uks-tst-001/providers/Microsoft.KeyVault/vaults/kv-ldo-uks-tst-001",
+                    "chartType": 0,
+                    "metrics": [
+                      {
+                        "name": "ServiceApiHit",
+                        "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-ldo-uks-tst-001/providers/Microsoft.KeyVault/vaults/kv-ldo-uks-tst-001"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "type": "Extension/Microsoft_Azure_Monitoring/PartType/MetricsChartPart"
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": { "model": {} }
+  },
+  "name": "Operations overview",
+  "type": "Microsoft.Portal/dashboards",
+  "location": "INSERT LOCATION",
+  "tags": { "hidden-title": "Operations overview", "costCentre": "elsewhere" },
+  "apiVersion": "2022-12-01-preview"
+}

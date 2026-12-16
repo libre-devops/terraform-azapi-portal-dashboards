@@ -1,0 +1,27 @@
+{
+  "lenses": {
+    "0": {
+      "order": 0,
+      "parts": {
+        "0": {
+          "position": { "x": 0, "y": 0, "colSpan": 6, "rowSpan": 2 },
+          "metadata": {
+            "inputs": [],
+            "type": "Extension/HubsExtension/PartType/MarkdownPart",
+            "settings": {
+              "content": {
+                "settings": {
+                  "content": "## Moved from azurerm_portal_dashboard\nThis dashboard's JSON uses the keyed lenses and parts that azurerm_portal_dashboard takes.",
+                  "title": "Legacy form",
+                  "subtitle": "",
+                  "markdownUri": null
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "metadata": { "model": {} }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/dashboards/providers/Microsoft.Portal/dashboards/3a4e6c1b-0f6d-4c8e-9a7b-2d5f1e8c9b0a",
+  "name": "3a4e6c1b-0f6d-4c8e-9a7b-2d5f1e8c9b0a",
+  "type": "Microsoft.Portal/dashboards",
+  "location": "uksouth",
+  "tags": { "hidden-title": "  Shared estate  " },
+  "properties": {
+    "provisioningState": "Succeeded",
+    "lenses": [ { "order": 0, "parts": [] } ],
+    "metadata": { "model": {} }
+  }
+}

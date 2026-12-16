@@ -1,0 +1,18 @@
+{
+  "lenses": [
+    {
+      "order": 0,
+      "parts": [
+        {
+          "position": { "x": 0, "y": 0, "colSpan": 6, "rowSpan": 2 },
+          "metadata": {
+            "inputs": [],
+            "type": "Extension/HubsExtension/PartType/MarkdownPart",
+            "settings": { "content": { "content": "## Hello", "title": "Hello", "subtitle": "", "markdownSource": 1 } }
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {}
+}

@@ -1,0 +1,15 @@
+{
+  "lenses": {
+    "10": { "order": 10, "parts": {} },
+    "0": {
+      "order": 0,
+      "parts": {
+        "10": { "position": { "x": 0, "y": 10, "colSpan": 2, "rowSpan": 1 } },
+        "2": { "position": { "x": 0, "y": 2, "colSpan": 2, "rowSpan": 1 } },
+        "0": { "position": { "x": 0, "y": 0, "colSpan": 2, "rowSpan": 1 } }
+      }
+    },
+    "2": { "order": 2, "parts": {} }
+  },
+  "metadata": { "model": { "timeRange": { "value": { "relative": { "duration": 24, "timeUnit": 1 } } } } }
+}
